@@ -1,0 +1,7 @@
+<Project>
+  <!-- Avoid probing per-user legacy Windows SDK folders for SDK-style net*-windows builds. -->
+  <PropertyGroup Condition="'$(TargetPlatformIdentifier)' == 'Windows' and '$(TargetPlatformMoniker)' == ''">
+    <TargetPlatformMoniker>Windows,Version=7.0</TargetPlatformMoniker>
+    <TargetPlatformDisplayName>Windows</TargetPlatformDisplayName>
+  </PropertyGroup>
+</Project>

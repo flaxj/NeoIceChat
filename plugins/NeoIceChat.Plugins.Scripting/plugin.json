@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "org.neoicechat.scripting.csharp",
+  "name": "NeoIceChat C# Scripting",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "entryAssembly": "NeoIceChat.Plugins.Scripting.dll",
+  "entryType": "NeoIceChat.Plugins.Scripting.ScriptingPlugin",
+  "minimumHostVersion": "0.1.0",
+  "authors": [
+    "NeoIceChat contributors"
+  ],
+  "requestedFeatures": [
+    "commands",
+    "irc.send",
+    "settings"
+  ],
+  "files": {}
+}

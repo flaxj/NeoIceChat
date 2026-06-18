@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Description>Optional WinForms extension contracts for NeoIceChat plugins.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NeoIceChat.Plugin.Abstractions/NeoIceChat.Plugin.Abstractions.csproj" />
+  </ItemGroup>
+</Project>
+

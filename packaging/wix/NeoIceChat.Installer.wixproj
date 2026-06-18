@@ -1,0 +1,23 @@
+<Project Sdk="WixToolset.Sdk/5.0.2">
+  <PropertyGroup>
+    <OutputName>NeoIceChat-$(NeoIceChatVersion)-win-x64</OutputName>
+    <OutputPath>../../artifacts/</OutputPath>
+    <DebugType>none</DebugType>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <NeoIceChatVersion Condition="'$(NeoIceChatVersion)' == ''">0.1.0</NeoIceChatVersion>
+    <PublishDir Condition="'$(PublishDir)' == ''">../../artifacts/publish/win-x64</PublishDir>
+    <DefineConstants>NeoIceChatVersion=$(NeoIceChatVersion);PublishDir=$(PublishDir)</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <BindPath Include="$(PublishDir)" />
+    <PackageReference Include="WixToolset.Heat" />
+    <HarvestDirectory Include="$(PublishDir)">
+      <ComponentGroupName>PublishedFiles</ComponentGroupName>
+      <DirectoryRefId>INSTALLFOLDER</DirectoryRefId>
+      <SuppressCom>true</SuppressCom>
+      <SuppressRegistry>true</SuppressRegistry>
+      <SuppressRootDirectory>true</SuppressRootDirectory>
+      <PreprocessorVariable>var.PublishDir</PreprocessorVariable>
+    </HarvestDirectory>
+  </ItemGroup>
+</Project>

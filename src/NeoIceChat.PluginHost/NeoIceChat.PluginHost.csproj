@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Description>Validated package installation and collectible plugin loading for NeoIceChat.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NeoIceChat.Plugin.Abstractions/NeoIceChat.Plugin.Abstractions.csproj" />
+    <ProjectReference Include="../NeoIceChat.Plugin.WinForms/NeoIceChat.Plugin.WinForms.csproj" />
+  </ItemGroup>
+</Project>

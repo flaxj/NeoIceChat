@@ -1,0 +1,19 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package
+    Name="NeoIceChat"
+    Manufacturer="NeoIceChat contributors"
+    Version="$(var.NeoIceChatVersion)"
+    UpgradeCode="8A7BB076-DB8E-4D99-B866-A77275886830"
+    Scope="perMachine">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of NeoIceChat is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="INSTALLFOLDER" Name="NeoIceChat" />
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="NeoIceChat" Level="1">
+      <ComponentGroupRef Id="PublishedFiles" />
+    </Feature>
+  </Package>
+</Wix>

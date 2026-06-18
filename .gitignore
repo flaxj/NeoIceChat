@@ -1,0 +1,37 @@
+# Visual Studio and user state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+artifacts/
+publish/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Packages and local tools
+packages/
+.packages/
+.dotnet/
+.sandbox-profile/
+.store/
+
+# Generated release files
+*.msi
+*.msix
+*.zip
+*.sha256
+*.sbom.json
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

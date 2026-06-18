@@ -1,0 +1,29 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.100-preview.5.26302.115
+          dotnet-quality: preview
+      - name: Build release artifacts
+        shell: pwsh
+        run: ./scripts/Build-Release.ps1 -Version '${{ github.ref_name }}'.TrimStart('v')
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/*.zip
+            artifacts/*.msi
+            artifacts/*.sha256
+            artifacts/*.sbom.json
+

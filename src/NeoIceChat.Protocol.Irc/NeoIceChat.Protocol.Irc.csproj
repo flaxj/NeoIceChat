@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Streaming IRC protocol implementation for NeoIceChat.</Description>
+  </PropertyGroup>
+</Project>
+

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "org.neoicechat.sample",
+  "name": "NeoIceChat Sample Plugin",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "entryAssembly": "NeoIceChat.Plugins.Sample.dll",
+  "entryType": "NeoIceChat.Plugins.Sample.SamplePlugin",
+  "minimumHostVersion": "0.1.0",
+  "authors": [
+    "NeoIceChat contributors"
+  ],
+  "requestedFeatures": [
+    "commands",
+    "irc.events",
+    "irc.send"
+  ],
+  "files": {}
+}

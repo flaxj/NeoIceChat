@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeoIceChat.App/NeoIceChat.App.csproj" />
+    <Project Path="src/NeoIceChat.Core/NeoIceChat.Core.csproj" />
+    <Project Path="src/NeoIceChat.Infrastructure/NeoIceChat.Infrastructure.csproj" />
+    <Project Path="src/NeoIceChat.Plugin.Abstractions/NeoIceChat.Plugin.Abstractions.csproj" />
+    <Project Path="src/NeoIceChat.Plugin.WinForms/NeoIceChat.Plugin.WinForms.csproj" />
+    <Project Path="src/NeoIceChat.PluginHost/NeoIceChat.PluginHost.csproj" />
+    <Project Path="src/NeoIceChat.Protocol.Irc/NeoIceChat.Protocol.Irc.csproj" />
+  </Folder>
+  <Folder Name="/plugins/">
+    <Project Path="plugins/NeoIceChat.Plugins.Scripting/NeoIceChat.Plugins.Scripting.csproj" />
+    <Project Path="plugins/NeoIceChat.Plugins.Sample/NeoIceChat.Plugins.Sample.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NeoIceChat.App.SmokeTests/NeoIceChat.App.SmokeTests.csproj" />
+    <Project Path="tests/NeoIceChat.Infrastructure.Tests/NeoIceChat.Infrastructure.Tests.csproj" />
+    <Project Path="tests/NeoIceChat.PluginHost.Tests/NeoIceChat.PluginHost.Tests.csproj" />
+    <Project Path="tests/NeoIceChat.Protocol.Irc.Tests/NeoIceChat.Protocol.Irc.Tests.csproj" />
+  </Folder>
+</Solution>

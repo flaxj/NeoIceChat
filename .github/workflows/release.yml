@@ -19,7 +19,7 @@ jobs:
       - name: Build release artifacts
         shell: pwsh
         run: ./scripts/Build-Release.ps1 -Version '${{ github.ref_name }}'.TrimStart('v')
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           files: |
             artifacts/*.zip
